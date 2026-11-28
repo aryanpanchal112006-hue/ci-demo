@@ -1,0 +1,4 @@
+./app.py:8:17: W292 no newline at end of file
+./conftest.py:1:1: E265 block comment should start with '# '
+./conftest.py:1:26: W292 no newline at end of file
+./tests/test_app.py:15:21: W292 no newline at end of file

@@ -1,2 +1,2 @@
 pytest
-flake8
+flake8requests==99.0.0

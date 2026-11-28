@@ -1,0 +1,12 @@
+Requirement already satisfied: pytest in /usr/local/python/3.14.2/lib/python3.14/site-packages (from -r requirements.txt (line 1)) (9.2.0)
+Requirement already satisfied: flake8 in /usr/local/python/3.14.2/lib/python3.14/site-packages (from -r requirements.txt (line 2)) (7.5.0)
+Requirement already satisfied: iniconfig>=2 in /usr/local/python/3.14.2/lib/python3.14/site-packages (from pytest->-r requirements.txt (line 1)) (2.3.1)
+Requirement already satisfied: packaging>=24 in /home/codespace/.local/lib/python3.14/site-packages (from pytest->-r requirements.txt (line 1)) (26.3)
+Requirement already satisfied: pluggy<2,>=1.6 in /usr/local/python/3.14.2/lib/python3.14/site-packages (from pytest->-r requirements.txt (line 1)) (1.7.0)
+Requirement already satisfied: pygments>=2.15 in /home/codespace/.local/lib/python3.14/site-packages (from pytest->-r requirements.txt (line 1)) (2.21.0)
+Requirement already satisfied: mccabe<0.8.0,>=0.7.0 in /usr/local/python/3.14.2/lib/python3.14/site-packages (from flake8->-r requirements.txt (line 2)) (0.7.0)
+Requirement already satisfied: pycodestyle<2.16.0,>=2.15.0 in /usr/local/python/3.14.2/lib/python3.14/site-packages (from flake8->-r requirements.txt (line 2)) (2.15.0)
+Requirement already satisfied: pyflakes<4.2.0,>=4.1.0 in /usr/local/python/3.14.2/lib/python3.14/site-packages (from flake8->-r requirements.txt (line 2)) (4.1.0)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: python3 -m pip install --upgrade pip
